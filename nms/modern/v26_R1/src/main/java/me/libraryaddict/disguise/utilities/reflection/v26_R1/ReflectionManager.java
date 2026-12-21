@@ -134,4 +134,9 @@ public class ReflectionManager extends ReflectionManagerLayered {
     public ChunkMap.TrackedEntity getEntityTracker(Entity target) {
         return ((CraftEntity) target).getHandle().moonrise$getTrackedEntity();
     }
+
+    @Override
+    public void setImpulse(Entity entity) {
+        ((CraftEntity) entity).getHandle().needsSync = true;
+    }
 }
