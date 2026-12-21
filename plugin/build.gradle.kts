@@ -11,7 +11,7 @@ plugins {
     `maven-publish`
 }
 
-version = "11.0.18-SNAPSHOT"
+version = "26.9.26"
 
 dependencies {
     compileOnly(project(":shared"))
